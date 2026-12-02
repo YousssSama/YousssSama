@@ -1,126 +1,223 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- ================================================== -->
+<!--                     HEADER                         -->
+<!-- ================================================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:000000,50:0d2818,100:14532d&text=YousssSama&fontColor=00ff88&fontSize=70&animation=fadeIn&fontAlignY=40&desc=Cybersecurity%20%7C%20Software%20Engineering&descAlignY=65&descSize=18&section=header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:000000,50:0d2818,100:14532d&text=YousssSama&fontColor=00FF88&fontSize=70&animation=fadeIn&fontAlignY=40&desc=Cybersecurity%20%7C%20Software%20Engineering&descAlignY=65&descSize=18&section=header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=800&lines=Cybersecurity+Enthusiast;Software+Engineering;Offensive+Security+%26+Research;Build.+Break.+Learn.+Repeat.;Always+Learning.+Always+Improving." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=750&lines=Cybersecurity+Enthusiast;Offensive+Security+%26+Research;Software+Engineering;Build.+Break.+Learn.+Repeat.;Stay+Curious.+Hack+Ethically." />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YousssSama&label=Profile%20views&color=00a86b&style=flat" />
-  <img src="https://img.shields.io/github/followers/YousssSama?label=Followers&style=flat&color=00a86b" />
-  <img src="https://img.shields.io/github/stars/YousssSama?affiliations=OWNER&style=flat&color=00a86b&label=Stars" />
+  <img src="https://komarev.com/ghpvc/?username=YousssSama&label=Profile%20views&color=00a86b&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/YousssSama?label=Followers&style=flat-square&color=00a86b&logo=github" />
+  <img src="https://img.shields.io/github/stars/YousssSama?affiliations=OWNER&style=flat-square&color=00a86b&logo=github&label=Stars" />
 </p>
 
 ---
 
-## About Me
+<!-- ================================================== -->
+<!--                    ABOUT ME                        -->
+<!-- ================================================== -->
+
+<h2 align="center">About Me</h2>
 
 ```yaml
 alias: YousssSama
-field: Computer Science & Engineering
+domain: Computer Science & Engineering
 
 interests:
   - Cybersecurity
   - Offensive Security
   - Vulnerability Research
+  - Web Application Security
   - Cryptography
+  - Network Security
   - Software Engineering
   - Internet of Things
-  - Cloud Infrastructure
   - Automation
 
 mindset: "Build. Break. Learn. Repeat."
+status: "Always learning"
 ```
 
-Computer science and engineering enthusiast with a strong interest in cybersecurity, software development and emerging technologies.
-
-Focused on understanding complex systems, exploring security weaknesses in authorized environments, building reliable solutions and continuously improving technical skills.
+<p align="center">
+  Passionate about cybersecurity, software engineering and emerging technologies.<br/>
+  Interested in understanding complex systems, security research<br/>
+  and building secure, reliable software.
+</p>
 
 ---
 
-## Technical Arsenal
+<!-- ================================================== -->
+<!--                 CYBERSECURITY                      -->
+<!-- ================================================== -->
 
-### Programming & Scripting
+<h2 align="center">Security Arsenal</h2>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,go,python,java,js,dart,php,r,bash,powershell,html&theme=dark&perline=12" />
+<h3 align="center">Operating Systems & Security Environments</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kali,linux,debian,ubuntu,windows&theme=dark" />
 </p>
 
-### Cybersecurity & Networking
-
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-0D1117?style=for-the-badge&logo=hackthebox&logoColor=00FF88)
-![Cryptography](https://img.shields.io/badge/Cryptography-0D1117?style=for-the-badge&logoColor=00FF88)
-![Web Security](https://img.shields.io/badge/Web_Security-0D1117?style=for-the-badge&logo=owasp&logoColor=00FF88)
-![Cisco](https://img.shields.io/badge/Cisco-0D1117?style=for-the-badge&logo=cisco&logoColor=00FF88)
-![JWT](https://img.shields.io/badge/JWT-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=00FF88)
-
-### Web & Application Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,vue,flutter,flask,bootstrap,npm,p5js&theme=dark&perline=12" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali_Linux-0D1117?style=for-the-badge&logo=kalilinux&logoColor=557C94" />
+  <img src="https://img.shields.io/badge/Parrot_OS-0D1117?style=for-the-badge&logo=parrotsecurity&logoColor=15E0ED" />
+  <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624" />
 </p>
 
-### Cloud, Infrastructure & DevOps
+<h3 align="center">Security Tools & Technologies</h3>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,nginx,azure,cloudflare,firebase,git,github,gitlab,grafana&theme=dark&perline=12" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Burp_Suite-0D1117?style=for-the-badge&logo=burpsuite&logoColor=FF6633" />
+  <img src="https://img.shields.io/badge/Wireshark-0D1117?style=for-the-badge&logo=wireshark&logoColor=1679A7" />
+  <img src="https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=2596CD" />
+  <img src="https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logoColor=white" />
 </p>
 
-![OVH](https://img.shields.io/badge/OVH-0D1117?style=for-the-badge&logo=ovh&logoColor=white)
-![Vagrant](https://img.shields.io/badge/Vagrant-0D1117?style=for-the-badge&logo=vagrant&logoColor=white)
-![Gunicorn](https://img.shields.io/badge/Gunicorn-0D1117?style=for-the-badge&logo=gunicorn&logoColor=white)
-![Mosquitto](https://img.shields.io/badge/MQTT_Mosquitto-0D1117?style=for-the-badge&logo=eclipsemosquitto&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/OWASP-0D1117?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cisco-0D1117?style=for-the-badge&logo=cisco&logoColor=1BA0D7" />
+  <img src="https://img.shields.io/badge/OpenSSL-0D1117?style=for-the-badge&logo=openssl&logoColor=FF0000" />
+  <img src="https://img.shields.io/badge/JWT-0D1117?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
+</p>
 
-### Databases
+<p align="center">
+  <img src="https://img.shields.io/badge/WireGuard-0D1117?style=for-the-badge&logo=wireguard&logoColor=88171A" />
+  <img src="https://img.shields.io/badge/OpenVPN-0D1117?style=for-the-badge&logo=openvpn&logoColor=EA7E20" />
+  <img src="https://img.shields.io/badge/VirusTotal-0D1117?style=for-the-badge&logo=virustotal&logoColor=394EFF" />
+  <img src="https://img.shields.io/badge/Tor-0D1117?style=for-the-badge&logo=torbrowser&logoColor=7D4698" />
+</p>
 
-<p align="left">
+<h3 align="center">Security Research & Learning Platforms</h3>
+
+<p align="center">
+  <a href="https://www.hackthebox.com/">
+    <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+  </a>
+  <a href="https://tryhackme.com/">
+    <img src="https://img.shields.io/badge/TryHackMe-111927?style=for-the-badge&logo=tryhackme&logoColor=FF0000" />
+  </a>
+  <a href="https://portswigger.net/web-security">
+    <img src="https://img.shields.io/badge/PortSwigger-111927?style=for-the-badge&logo=portswigger&logoColor=FF6633" />
+  </a>
+  <a href="https://ctftime.org/">
+    <img src="https://img.shields.io/badge/CTFtime-111927?style=for-the-badge&logo=ctftime&logoColor=white" />
+  </a>
+</p>
+
+<h3 align="center">Research Interests</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Web_Security-003D29?style=flat-square" />
+  <img src="https://img.shields.io/badge/Bug_Bounty-003D29?style=flat-square" />
+  <img src="https://img.shields.io/badge/OSINT-003D29?style=flat-square" />
+  <img src="https://img.shields.io/badge/Network_Security-003D29?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cryptography-003D29?style=flat-square" />
+  <img src="https://img.shields.io/badge/CTF-003D29?style=flat-square" />
+  <img src="https://img.shields.io/badge/Secure_Coding-003D29?style=flat-square" />
+</p>
+
+---
+
+<!-- ================================================== -->
+<!--                SOFTWARE ENGINEERING                -->
+<!-- ================================================== -->
+
+<h2 align="center">Software Engineering</h2>
+
+<h3 align="center">Programming & Scripting</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,go,python,java,js,dart,php,r,bash,powershell,html&theme=dark&perline=6" />
+</p>
+
+<h3 align="center">Web & Application Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vue,flutter,flask,bootstrap,npm,p5js&theme=dark&perline=7" />
+</p>
+
+<h3 align="center">Cloud, Infrastructure & DevOps</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,nginx,azure,cloudflare,firebase,git,github,gitlab,grafana&theme=dark&perline=5" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OVH-0D1117?style=for-the-badge&logo=ovh&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vagrant-0D1117?style=for-the-badge&logo=vagrant&logoColor=1868F2" />
+  <img src="https://img.shields.io/badge/Gunicorn-0D1117?style=for-the-badge&logo=gunicorn&logoColor=499848" />
+  <img src="https://img.shields.io/badge/Mosquitto-0D1117?style=for-the-badge&logo=eclipsemosquitto&logoColor=white" />
+</p>
+
+<h3 align="center">Databases</h3>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
 </p>
 
-![MariaDB](https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/MariaDB-0D1117?style=for-the-badge&logo=mariadb&logoColor=white" />
+</p>
 
-### Data Science & Machine Learning
+<h3 align="center">Data Science & Machine Learning</h3>
 
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![MLflow](https://img.shields.io/badge/MLflow-0D1117?style=for-the-badge&logo=mlflow&logoColor=0194E2)
-![Plotly](https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=4DABCF" />
+  <img src="https://img.shields.io/badge/Matplotlib-0D1117?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Scikit_Learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" />
+</p>
 
-### Design & Project Management
+<p align="center">
+  <img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00" />
+  <img src="https://img.shields.io/badge/MLflow-0D1117?style=for-the-badge&logo=mlflow&logoColor=0194E2" />
+  <img src="https://img.shields.io/badge/Plotly-0D1117?style=for-the-badge&logo=plotly&logoColor=white" />
+</p>
 
-<p align="left">
+<h3 align="center">Design & Project Management</h3>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=figma&theme=dark" />
 </p>
 
-![Canva](https://img.shields.io/badge/Canva-0D1117?style=for-the-badge&logo=canva&logoColor=00C4CC)
-![Jira](https://img.shields.io/badge/Jira-0D1117?style=for-the-badge&logo=jira&logoColor=0052CC)
-
----
-
-## GitHub Statistics
-
 <p align="center">
-  <img width="65%" src="https://github-readme-stats.vercel.app/api?username=YousssSama&show_icons=true&theme=dark&include_all_commits=true&hide_border=false&bg_color=151515&title_color=FFFFFF&text_color=A0A0A0&icon_color=7FFF90&border_color=A0A0A0&rank_icon=github" />
-</p>
-
-<p align="center">
-  <img width="65%" src="https://nirzak-streak-stats.vercel.app/?user=YousssSama&theme=dark&hide_border=false&background=151515&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" />
-</p>
-
-<p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousssSama&layout=compact&langs_count=10&theme=dark&bg_color=151515&title_color=FFFFFF&text_color=A0A0A0&border_color=A0A0A0" />
+  <img src="https://img.shields.io/badge/Canva-0D1117?style=for-the-badge&logo=canva&logoColor=00C4CC" />
+  <img src="https://img.shields.io/badge/Jira-0D1117?style=for-the-badge&logo=jira&logoColor=0052CC" />
 </p>
 
 ---
 
-## Contribution Activity
+<!-- ================================================== -->
+<!--                  GITHUB STATS                      -->
+<!-- ================================================== -->
+
+<h2 align="center">GitHub Statistics</h2>
+
+<p align="center">
+  <img width="75%" src="https://github-readme-stats.vercel.app/api?username=YousssSama&show_icons=true&theme=dark&include_all_commits=true&hide_border=false&bg_color=151515&title_color=FFFFFF&text_color=A0A0A0&icon_color=7FFF90&border_color=A0A0A0&rank_icon=github" />
+</p>
+
+<p align="center">
+  <img width="75%" src="https://nirzak-streak-stats.vercel.app/?user=YousssSama&theme=dark&hide_border=false&background=151515&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" />
+</p>
+
+<p align="center">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousssSama&layout=compact&langs_count=10&theme=dark&bg_color=151515&title_color=FFFFFF&text_color=A0A0A0&border_color=A0A0A0" />
+</p>
+
+---
+
+<!-- ================================================== -->
+<!--              CONTRIBUTION ACTIVITY                 -->
+<!-- ================================================== -->
+
+<h2 align="center">Contribution Activity</h2>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YousssSama&bg_color=0d1117&color=00ff88&line=00a86b&point=ffffff&area=true&area_color=00ff88&hide_border=true" />
@@ -128,21 +225,28 @@ Focused on understanding complex systems, exploring security weaknesses in autho
 
 ---
 
-## Philosophy
+<!-- ================================================== -->
+<!--                    PHILOSOPHY                      -->
+<!-- ================================================== -->
+
+<h2 align="center">Philosophy</h2>
 
 <p align="center">
-  <i>"Build. Break. Learn. Repeat."</i>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1500&color=00FF88&center=true&vCenter=true&width=650&lines=Security+through+knowledge.;Progress+through+curiosity.;Build.+Break.+Learn.+Repeat." />
 </p>
 
 <p align="center">
-  Security through knowledge. Progress through curiosity.
+  <i>Stay curious. Think critically. Hack ethically.</i>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YousssSama&label=Profile%20views&color=brightgreen&style=flat" />
+  <img src="https://img.shields.io/badge/Connection-Secure-003D29?style=flat-square&logo=letsencrypt&logoColor=00FF88" alt="Security-themed decorative badge" />
+  <img src="https://img.shields.io/badge/Identity-Pseudonymous-003D29?style=flat-square&logoColor=00FF88" />
 </p>
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ================================================== -->
+<!--                     FOOTER                         -->
+<!-- ================================================== -->
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:000000,50:0d2818,100:14532d&section=footer" />
