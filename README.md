@@ -199,28 +199,26 @@ status: "Always learning"
 
 <h2 align="center">GitHub Statistics</h2>
 
+<!-- General Statistics -->
 <p align="center">
-  <img width="75%" src="https://github-readme-stats.vercel.app/api?username=YousssSama&show_icons=true&theme=dark&include_all_commits=true&hide_border=false&bg_color=151515&title_color=FFFFFF&text_color=A0A0A0&icon_color=7FFF90&border_color=A0A0A0&rank_icon=github" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YousssSama&theme=github_dark" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YousssSama&theme=github_dark&utcOffset=0" alt="Productive Time" />
 </p>
 
+<!-- Programming Languages -->
 <p align="center">
-  <img width="75%" src="https://nirzak-streak-stats.vercel.app/?user=YousssSama&theme=dark&hide_border=false&background=151515&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YousssSama&theme=github_dark" alt="Repositories per Language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YousssSama&theme=github_dark" alt="Most Used Languages" />
 </p>
 
+<!-- Contributions -->
 <p align="center">
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousssSama&layout=compact&langs_count=10&theme=dark&bg_color=151515&title_color=FFFFFF&text_color=A0A0A0&border_color=A0A0A0" />
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YousssSama&theme=github_dark" alt="Contribution Activity" />
 </p>
 
----
-
-<!-- ================================================== -->
-<!--              CONTRIBUTION ACTIVITY                 -->
-<!-- ================================================== -->
-
-<h2 align="center">Contribution Activity</h2>
-
+<!-- GitHub Streak -->
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YousssSama&bg_color=0d1117&color=00ff88&line=00a86b&point=ffffff&area=true&area_color=00ff88&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=YousssSama&theme=dark&background=0D1117&border=30363D&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" alt="GitHub Streak" />
 </p>
 
 ---
