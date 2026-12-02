@@ -194,36 +194,6 @@ status: "Always learning"
 ---
 
 <!-- ================================================== -->
-<!--                  GITHUB STATS                      -->
-<!-- ================================================== -->
-
-<h2 align="center">GitHub Statistics</h2>
-
-<!-- General Statistics -->
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YousssSama&theme=github_dark" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YousssSama&theme=github_dark&utcOffset=0" alt="Productive Time" />
-</p>
-
-<!-- Programming Languages -->
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YousssSama&theme=github_dark" alt="Repositories per Language" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YousssSama&theme=github_dark" alt="Most Used Languages" />
-</p>
-
-<!-- Contributions -->
-<p align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YousssSama&theme=github_dark" alt="Contribution Activity" />
-</p>
-
-<!-- GitHub Streak -->
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=YousssSama&theme=dark&background=0D1117&border=30363D&ring=00FF88&fire=00FF88&currStreakLabel=00FF88" alt="GitHub Streak" />
-</p>
-
----
-
-<!-- ================================================== -->
 <!--                    PHILOSOPHY                      -->
 <!-- ================================================== -->
 
